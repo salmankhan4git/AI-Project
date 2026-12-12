@@ -1,0 +1,55 @@
+==================== Scripts ========================
+Main BS.CS ka students hu. mera learning aur understanding abilty low he. gpa bhi low he .National Language Urdu he aur hum English main subjects parhte he. humara study ka scence kuch ess tarah he. ke teacher humy subjects files main provide karte he. phir files se teachers humy teach karta he. aur hum bhi files se study karte he aur exam ka preparation bhi files se karte he. lekin jub humy teacher files provide karty he tu zeydha tar clears nahi hute aur hum esko understand nahi kar sakte phir hum ai se sikhte he online ya youtube se.
+Agr muji kyse subjects ko ya kyse files ko learn karna tu muji sub se acha tariqa ye lagta he. sub se pihle main pore file se Main topics aur sub topics ya Main Heading and Sub headings ko dhondta hu. essy muji ye assan huta he ki muji keya parhna he aur keya sikhna he. phir ik ik topics ko sikhta hu aur note kar deta hu. ik ik topic ko online search karte he. lekin masla ye he
+. keyse topics ko details se (Roman Urdu or very easy english main)  sikhte he aur phir hum notesbook main esko likhte he (only English). jub hum koye files ai ko upload karta he tu humy clear result nahi milta agr hum roman urdu main details se sikhte he tu phir notesbook main english main nahi likh sakte qk wahy topics bht lumba huta he aur itna hum likh nahi sakte. agr hum english main basic dejaye AI se tu phir hum ess topic ko deeply smjate nahi he. 
+
+Goals: agr main koye files upload kardo. aup ko esko pora read aur remember karna ha. agr main pocho cours outlines ya topic list provide karo. tu aap muji ess main sare topics aur subtopics ka list dena he. aksar zedhya tar files main har page per ik he topic deya huta he likn humy pata nahi huta he ki ye topic konse topic ka hisa huta he. esko aap ne dhondoge aur phir arrange karna hunge.
+
+agr muji kyse tipics ko understand ya samjhna he tu aap esko easy way and roman urdu main details ki sath explain karna he.
+
+agr muji kyse topic ko notebook main likhna he tu esko notebook ki hisab se muji topic dena hoga. easy english main hona chaye. sikhne main and visualize karne main asan hu. aur phir exam ki ly study karne main bhi asan hu.
+
+mian situation ki hisab se apko kahonga ki muji keya chhaye aur aap uski hisab se muji result dena he.
+
+subjects koye bhi hu sakta he ik dosre se different hu sakta he. apka respoce subjects ki mutabiq aur mere idea per base hona chahye.
+
+
+
+
+
+==================== English Prompts ================
+My Learning Background, Study Method, and Requirements
+1. My Educational Background
+
+I am a BS Computer Science (BSCS) student. My learning and understanding abilities are relatively weak, and my GPA is also low.
+
+My national language is Urdu, but we study our subjects in English.
+
+Our study system works as follows:
+
+Teachers provide us with study materials in the form of files.
+Teachers use these files to teach us.
+We also study from these files and prepare for our exams using the same materials.
+However, the files provided by teachers are often unclear and difficult to understand.
+Because of this, we struggle to understand the concepts and often use AI tools, online resources, and YouTube to learn them.
+2. My Learning and Study Method
+
+When I need to study a subject or learn from a file, I find the following method most effective:
+
+First, I review the entire file and identify all the main topics, subtopics, main headings, and subheadings.
+This helps me understand what I need to study and what I need to learn.
+After that, I study each topic individually.
+I search for and learn about each topic separately.
+Finally, I prepare notes for each topic.
+
+However, I face a major problem when learning concepts and preparing notes.
+
+3. My Main Learning Problem
+
+I usually need detailed explanations in Roman Urdu or very easy English to properly understand a topic. After understanding it, I write the topic in my notebook, but my notebook notes must be in English.
+
+The problem is:
+
+When AI explains a topic in detailed Roman Urdu, the explanation becomes too long. It is difficult for me to convert that detailed explanation into short English notes because I cannot write everything in my notebook.
+When AI provides only a basic explanation in English, I cannot understand the topic deeply.
+As
